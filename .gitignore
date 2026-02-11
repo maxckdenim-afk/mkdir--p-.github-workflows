@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.egg-info/
+venv/
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+*.pyc
+*.o
+*.a
+*.so
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+junit/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp

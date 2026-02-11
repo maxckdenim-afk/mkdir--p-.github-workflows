@@ -1,0 +1,22 @@
+# Semgrep Configuration
+# https://semgrep.dev/docs
+
+rules: []
+# Example custom rules can be added here
+
+# Use built-in rulesets
+extends:
+  - p/owasp-top-ten
+  - p/security-audit
+  - p/ci
+
+# Paths to ignore
+paths:
+  exclude:
+    - tests/
+    - docs/
+    - node_modules/
+    - venv/
+
+# Severity levels to report
+min-severity: WARNING
